@@ -30,6 +30,10 @@ public class Shape {
 
     @Override
     public String toString() {
-        return "color=" + color + ", filled=" + filled;
+        String filledStatus = "not filled";
+        if (filled) {
+            filledStatus = "filled";
+        }
+        return "A Shape with color of " + color + " and " + filledStatus;
     }
 }

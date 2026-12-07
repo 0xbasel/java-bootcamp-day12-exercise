@@ -45,7 +45,7 @@ public class Rectangle extends Shape {
 
     @Override
     public String toString() {
-        return super.toString() + ", length=" + length + ", width=" + width;
+        return "A Rectangle with width=" + width + " and length=" + length + ", which is a subclass of " + super.toString();
     }
 }
 

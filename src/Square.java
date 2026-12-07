@@ -33,6 +33,6 @@ public class Square extends Rectangle {
 
     @Override
     public String toString() {
-        return super.toString() + ", side=" + getSide();
+        return "A Square with side=" + getSide() + ", which is a subclass of " + super.toString();
     }
 }
